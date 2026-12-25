@@ -1,0 +1,319 @@
+{
+  "counts": {
+    "governorates": 27,
+    "cities": 275,
+    "centers": 418,
+    "localities": 5814,
+    "districts": 38
+  },
+  "moved": 122,
+  "no_localities": [
+    "EG2109"
+  ],
+  "unresolved": [
+    {
+      "code": "EG140103",
+      "name_ar": "بنها",
+      "center_code": "EG1401",
+      "reason": "split_parent",
+      "successors": [
+        "EG14C01",
+        "EG14C02"
+      ]
+    },
+    {
+      "code": "EG240101",
+      "name_ar": "الاخصاص",
+      "center_code": "EG2401",
+      "reason": "split_parent",
+      "successors": [
+        "EG24C01",
+        "EG24C02",
+        "EG24C03"
+      ]
+    },
+    {
+      "code": "EG240102",
+      "name_ar": "قسم أول",
+      "center_code": "EG2401",
+      "reason": "split_parent",
+      "successors": [
+        "EG24C01",
+        "EG24C02",
+        "EG24C03"
+      ]
+    },
+    {
+      "code": "EG240103",
+      "name_ar": "قسم ثان",
+      "center_code": "EG2401",
+      "reason": "split_parent",
+      "successors": [
+        "EG24C01",
+        "EG24C02",
+        "EG24C03"
+      ]
+    },
+    {
+      "code": "EG240104",
+      "name_ar": "قسم ثالث",
+      "center_code": "EG2401",
+      "reason": "split_parent",
+      "successors": [
+        "EG24C01",
+        "EG24C02",
+        "EG24C03"
+      ]
+    },
+    {
+      "code": "EG240105",
+      "name_ar": "قسم رابع",
+      "center_code": "EG2401",
+      "reason": "split_parent",
+      "successors": [
+        "EG24C01",
+        "EG24C02",
+        "EG24C03"
+      ]
+    },
+    {
+      "code": "EG240106",
+      "name_ar": "قسم خامس",
+      "center_code": "EG2401",
+      "reason": "split_parent",
+      "successors": [
+        "EG24C01",
+        "EG24C02",
+        "EG24C03"
+      ]
+    },
+    {
+      "code": "EG240107",
+      "name_ar": "كفر المنصورة القبلي",
+      "center_code": "EG2401",
+      "reason": "split_parent",
+      "successors": [
+        "EG24C01",
+        "EG24C02",
+        "EG24C03"
+      ]
+    },
+    {
+      "code": "EG240802",
+      "name_ar": "ابراهيم",
+      "center_code": "EG2408",
+      "reason": "split_parent",
+      "successors": [
+        "EG24C04",
+        "EG24C05"
+      ]
+    },
+    {
+      "code": "EG240830",
+      "name_ar": "حسن - حسن ايات",
+      "center_code": "EG2408",
+      "reason": "split_parent",
+      "successors": [
+        "EG24C04",
+        "EG24C05"
+      ]
+    },
+    {
+      "code": "EG240839",
+      "name_ar": "طرفا",
+      "center_code": "EG2408",
+      "reason": "split_parent",
+      "successors": [
+        "EG24C04",
+        "EG24C05"
+      ]
+    },
+    {
+      "code": "EG280101",
+      "name_ar": "اولى",
+      "center_code": "EG2801",
+      "reason": "split_parent",
+      "successors": [
+        "EG28C01",
+        "EG28C02"
+      ]
+    },
+    {
+      "code": "EG280102",
+      "name_ar": "ثانية",
+      "center_code": "EG2801",
+      "reason": "split_parent",
+      "successors": [
+        "EG28C01",
+        "EG28C02"
+      ]
+    },
+    {
+      "code": "EG280103",
+      "name_ar": "ثالثة",
+      "center_code": "EG2801",
+      "reason": "split_parent",
+      "successors": [
+        "EG28C01",
+        "EG28C02"
+      ]
+    },
+    {
+      "code": "EG280104",
+      "name_ar": "منطقة خزان أسوان",
+      "center_code": "EG2801",
+      "reason": "split_parent",
+      "successors": [
+        "EG28C01",
+        "EG28C02"
+      ]
+    },
+    {
+      "code": "EG340611",
+      "name_ar": "قرية",
+      "center_code": "EG3406",
+      "reason": "ambiguous_name",
+      "successors": []
+    },
+    {
+      "code": "EG350501",
+      "name_ar": "مدينة شرم الشيخ",
+      "center_code": "EG3505",
+      "reason": "split_parent",
+      "successors": [
+        "EG35C01",
+        "EG35C02"
+      ]
+    },
+    {
+      "code": "EG350502",
+      "name_ar": "رأس محمد",
+      "center_code": "EG3505",
+      "reason": "split_parent",
+      "successors": [
+        "EG35C01",
+        "EG35C02"
+      ]
+    },
+    {
+      "code": "EG350503",
+      "name_ar": "رأس نصراني",
+      "center_code": "EG3505",
+      "reason": "split_parent",
+      "successors": [
+        "EG35C01",
+        "EG35C02"
+      ]
+    },
+    {
+      "code": "EG350504",
+      "name_ar": "القرى السياحية - نعمه",
+      "center_code": "EG3505",
+      "reason": "split_parent",
+      "successors": [
+        "EG35C01",
+        "EG35C02"
+      ]
+    },
+    {
+      "code": "EG350505",
+      "name_ar": "السلك",
+      "center_code": "EG3505",
+      "reason": "split_parent",
+      "successors": [
+        "EG35C01",
+        "EG35C02"
+      ]
+    },
+    {
+      "code": "EG350506",
+      "name_ar": "الغرقان",
+      "center_code": "EG3505",
+      "reason": "split_parent",
+      "successors": [
+        "EG35C01",
+        "EG35C02"
+      ]
+    },
+    {
+      "code": "EG350507",
+      "name_ar": "المرخاة",
+      "center_code": "EG3505",
+      "reason": "split_parent",
+      "successors": [
+        "EG35C01",
+        "EG35C02"
+      ]
+    },
+    {
+      "code": "EG350508",
+      "name_ar": "جزيرة تيران",
+      "center_code": "EG3505",
+      "reason": "split_parent",
+      "successors": [
+        "EG35C01",
+        "EG35C02"
+      ]
+    },
+    {
+      "code": "EG350509",
+      "name_ar": "جزيرة صنافير",
+      "center_code": "EG3505",
+      "reason": "split_parent",
+      "successors": [
+        "EG35C01",
+        "EG35C02"
+      ]
+    },
+    {
+      "code": "EG350510",
+      "name_ar": "دواسات الحصانات - الرويسات",
+      "center_code": "EG3505",
+      "reason": "split_parent",
+      "successors": [
+        "EG35C01",
+        "EG35C02"
+      ]
+    },
+    {
+      "code": "EG350511",
+      "name_ar": "وادي الخريزة",
+      "center_code": "EG3505",
+      "reason": "split_parent",
+      "successors": [
+        "EG35C01",
+        "EG35C02"
+      ]
+    },
+    {
+      "code": "EG350512",
+      "name_ar": "العاط",
+      "center_code": "EG3505",
+      "reason": "split_parent",
+      "successors": [
+        "EG35C01",
+        "EG35C02"
+      ]
+    },
+    {
+      "code": "EG350513",
+      "name_ar": "وادي الكيد",
+      "center_code": "EG3505",
+      "reason": "split_parent",
+      "successors": [
+        "EG35C01",
+        "EG35C02"
+      ]
+    },
+    {
+      "code": "EG350514",
+      "name_ar": "وادي مندر",
+      "center_code": "EG3505",
+      "reason": "split_parent",
+      "successors": [
+        "EG35C01",
+        "EG35C02"
+      ]
+    }
+  ]
+}

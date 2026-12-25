@@ -1,0 +1,202 @@
+{
+  "cairo": {
+    "label": "Cairo governorate, four regions and 38 districts",
+    "url": "https://www.cairo.gov.eg/ar/governorate-entities/areas/"
+  },
+  "amal": {
+    "label": "Cairo governorate, new name for Ezbet El Haggana",
+    "url": "https://www.cairo.gov.eg/ar/news/2026/a38516e4ac924963bc8ec4b606c6cff5"
+  },
+  "qassasin": {
+    "label": "Cabinet, Um Azzam in New Qassasin",
+    "url": "https://www.cabinet.gov.eg/News/Details/85080"
+  },
+  "qurna": {
+    "label": "Ministry of Planning, El Qibli Qamula",
+    "url": "https://mped.gov.eg/singlenews?id=5361&lang=ar&type=previous"
+  },
+  "westbank": {
+    "label": "Head of Qurna, villages of the west bank",
+    "url": "https://www.elwatannews.com/news/details/1444244"
+  },
+  "tenida": {
+    "label": "General Organization of Cultural Palaces, Tenida",
+    "url": "https://www.gocp.gov.eg/articles.aspx?ArticleID=207761"
+  },
+  "balat": {
+    "label": "State Information Service, city and center of Balat",
+    "url": "https://sis.gov.eg/ar/مصر/السياحة/الثقافية/اثار/الآثار-الإسلامية-فى-مدينة-الواحات/"
+  },
+  "bashendi": {
+    "label": "Egyptian Gazette, New Valley village plans",
+    "url": "https://www.cairo24.com/Upload/libfiles/116/8/315.pdf#page=22"
+  },
+  "kafrCities": {
+    "label": "Kafr El Sheikh governorate, four cities",
+    "url": "https://kfs.gov.eg/posts/محافظ-كفرالشيخ-يعلن-نتائج-التقييم-الشهري-لمستوى-آداء-المراكز-والمدن-ويهنئ-الفائزين"
+  },
+  "borg": {
+    "label": "National Election Authority, Burullus constituency",
+    "url": "https://www.elections.eg/images/pdfs/laws/senate_2025/24.pdf#page=67"
+  },
+  "sinai": {
+    "label": "South Sinai governorate, list of nine cities",
+    "url": "https://southsinai.gov.eg/StaticContent/TabContent?ParentId=5"
+  },
+  "wadi": {
+    "label": "South Sinai governorate, El Wadi village",
+    "url": "https://www.southsinai.gov.eg/City/Details/31"
+  },
+  "rawda": {
+    "label": "Cabinet, El Rawda village",
+    "url": "https://cabinet.gov.eg/Meeting/Details/3507"
+  },
+  "damietta": {
+    "label": "Law 85/2025, Damietta administrative units",
+    "url": "https://sis.gov.eg/media/647425/lawhubinfo_eg_law_85-2025.pdf#page=18"
+  },
+  "battikh": {
+    "label": "UN-Habitat, Kafr El Battikh spatial profile p. 64",
+    "url": "https://unhabitat.org/sites/default/files/2025/01/un-habitat_kafr_el_battikh-spatial_profile.pdf#page=64"
+  },
+  "dakahlia": {
+    "label": "CAPMAS July 2025, Kordi district p. 39",
+    "url": "https://old.capmas.gov.eg/Admin/Pages%20Files/20251127114135تقدير%20السكان%20لاقسام%20ومراكز%20جمهورية%20مصر%20العربية.pdf#page=39"
+  },
+  "demna": {
+    "label": "Dakahlia city appointments, Mahallet Demna and Mit Silsil",
+    "url": "https://www.alnaharegypt.com/1038665"
+  },
+  "sharkia": {
+    "label": "Governor citing decisions 452/2012 and 1531/2013",
+    "url": "https://www.youm7.com/story/2018/5/6/إنشاء-تعليمية-بصان-الحجر-ومنشأة-أبو-عمر-فى-الشرقية/3780423"
+  },
+  "sharkiaCenters": {
+    "label": "CAPMAS, Sharqia centers, July 2020",
+    "url": "https://censusinfo.capmas.gov.eg/metadata-ar-v4.2/index.php/catalog/1752/download/5650#page=28"
+  },
+  "banha": {
+    "label": "Interior Ministry, Banha civil registration districts",
+    "url": "https://www.laweg.net/framePlain.aspx?ItemID=91836&NID=112022&Type=6&action=ViewActivePages"
+  },
+  "kafr": {
+    "label": "Journal of the Faculty of Arts 56 (2024), p. 595, table 1 citing CAPMAS",
+    "url": "https://www.scribd.com/document/838096058/JARTF-Volume-2024-Issue-56-Page-591-627"
+  },
+  "mahalla": {
+    "label": "Interior Ministry, third Mahalla police district, article 1",
+    "url": "https://www.laweg.net/framePlain.aspx?ItemID=89975&NID=109891&Type=6&action=ViewActivePages"
+  },
+  "natrun": {
+    "label": "General Organization of Cultural Palaces, Wadi El Natrun",
+    "url": "https://www.gocp.gov.eg/articles.aspx?ArticleID=184230"
+  },
+  "ismCities": {
+    "label": "Cabinet decision 810/1996, Ismailia cities",
+    "url": "https://www.mksegypt.org/ar/decisions/27205"
+  },
+  "ismVillages": {
+    "label": "Egyptian Gazette 44/2024, p. 14, Ismailia villages",
+    "url": "https://cdn.vetogate.com/UploadCache/libfiles/489/1/0x0o/641.pdf#page=14"
+  },
+  "ismCenters": {
+    "label": "National Election Authority, Ismailia districts 2025 p. 39",
+    "url": "https://www.elections.eg/images/pdfs/laws/parliament_2025/60.pdf#page=39"
+  },
+  "giza": {
+    "label": "Abu El Numrus municipal statement, nine villages",
+    "url": "https://www.adaldonia.com/page.php?id=17980"
+  },
+  "talbia": {
+    "label": "Al Shorouk, El Kom El Akhdar in Talbia",
+    "url": "https://www.shorouknews.com/news/view.aspx?cdate=26072021&id=8fc54ef2-9948-4b41-9348-080498147007"
+  },
+  "october": {
+    "label": "Interior Ministry, article 3, third 6 October district",
+    "url": "https://www.laweg.net/framePlain.aspx?ItemID=101952&NID=126779&Type=6&action=ViewActivePages"
+  },
+  "shawashna": {
+    "label": "Egyptian Gazette 96/2021, Shawashna civil registration district",
+    "url": "https://media.elbalad.news/2024/10/large/870/5/398.pdf#page=19"
+  },
+  "fayoum": {
+    "label": "Interior Ministry order on Fayoum districts, reported by Dot Masr",
+    "url": "https://www.dotmsr.com/news/196/271245/وزير-الداخلية-ينشئ-قسم-شرطة-جديد-بالفيوم"
+  },
+  "minya": {
+    "label": "Interior Ministry, Minya civil registration districts, article 2",
+    "url": "https://www.laweg.net/framePlain.aspx?NID=99660&action=viewactivepages&itemid=81143&type=6"
+  },
+  "samalut": {
+    "label": "Interior Ministry decision 2595/2012, Samalut East and West",
+    "url": "https://www.laweg.net/framePlain.aspx?ItemID=81142&NID=99659&Type=6&action=ViewActivePages"
+  },
+  "samalutNames": {
+    "label": "CAPMAS 2016 population tables, archived copy, Samalut",
+    "url": "https://www.scribd.com/document/371231319/201610413713Heachat-Estimates-of-Population-Centers-in-2016"
+  },
+  "sohag": {
+    "label": "General Organization for Physical Planning, Saqulta",
+    "url": "https://gopp.gov.eg/الهيئة-تشارك-في-جلسة-استماع-تحديث-المخ-5/"
+  },
+  "aswan": {
+    "label": "Ministry of Interior, Aswan districts, 2026 p. 15",
+    "url": "https://moi.gov.eg/pdf/mobadraAman2026.pdf#page=15"
+  },
+  "matrouh": {
+    "label": "Cabinet decision 747/1990, El Alamein and El Negaila",
+    "url": "https://mksegypt.org/ar/decisions/28016"
+  },
+  "hadaba": {
+    "label": "National Election Authority, Umm El Sid plateau in Sharm 1",
+    "url": "https://www.elections.eg/images/pdfs/laws/parliament_2020/75.pdf#page=17"
+  },
+  "nabq": {
+    "label": "Interior Ministry decision 542/2015, Sharm 2 in Nabq",
+    "url": "https://ecesr.org/wp-content/uploads/2017/01/Tirran-W-Snafeer-2.0.pdf#page=348"
+  },
+  "nubaria": {
+    "label": "Cabinet, New Nubaria city",
+    "url": "https://www.cabinet.gov.eg/Meeting/Details/11743"
+  },
+  "numrus": {
+    "label": "Giza subdivision list, Abu El Numrus villages",
+    "url": "https://www.marefa.org/مراكز_محافظة_الجيزة"
+  },
+  "sarw": {
+    "label": "Opening of the Sarw police district",
+    "url": "https://www.dostor.org/1029021"
+  },
+  "placeholders": {
+    "label": "Upstream label identifies unregistered land, not a settlement",
+    "url": "https://github.com/Zeyad-Mohamed1/egypt-governorates-cities-villages/blob/56637b5cdf638a553f31d0305f6c7dd4eed1f799/data/localities.json"
+  },
+  "hasana": {
+    "label": "North Sinai information center village list, Al Hasana, reported in 2024",
+    "url": "https://www.youm7.com/story/2024/8/2/21-قرية-وثروات-معدنية-متنوعة-تعرف-على-مدينة-الحسنة-بوسط/6642338"
+  },
+  "bir": {
+    "label": "State Information Service, Bir El Abd and Romana villages and urban neighborhoods",
+    "url": "https://sis.gov.eg/media/360404/سيناء-أرض-تاريخ-عادات-وتقاليد.pdf#page=56"
+  },
+  "zow": {
+    "label": "North Sinai data on Sheikh Zuweid villages, reported in 2024",
+    "url": "https://www.youm7.com/amp/2024/3/11/التعمير-يتواصل-فى-الشيخ-زويد-بشمال-سيناء-توفير-محولات-وخطوط/6504426"
+  },
+  "nakhl": {
+    "label": "Cabinet decision 1565/1992, Nakhla and Rafah villages",
+    "url": "https://mksegypt.org/ar/decisions/24908"
+  },
+  "suezGulf": {
+    "label": "South Sinai village plans reported by El Watan",
+    "url": "https://www.elwatannews.com/news/details/7720338"
+  },
+  "giza2025": {
+    "label": "Law 85/2025, Giza electoral subdivisions",
+    "url": "https://sis.gov.eg/media/647425/lawhubinfo_eg_law_85-2025.pdf#page=10"
+  },
+  "gizaOld": {
+    "label": "CAPMAS table showing the historical association between Giza Markaz and Abu El Numrus",
+    "url": "https://portsaid.gov.eg/Upload/DocumentLibrary/AttachmentA/82/وفيات.pdf#page=46"
+  }
+}

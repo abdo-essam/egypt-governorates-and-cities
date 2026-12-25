@@ -1,0 +1,18 @@
+[
+  {"code":"EG12T901","locality":"EG121901","name_ar":"محلة دمنة","name_en":"Mahallet Demna","refs":["demna"]},
+  {"code":"EG13T901","locality":"EG130629","name_ar":"منشأة أبو عمر","name_en":"Monshaat Abu Omar","refs":["sharkia"]},
+  {"code":"EG13T902","locality":"EG130626","name_ar":"صان الحجر","name_en":"San El Hagar","refs":["sharkia"]},
+  {"code":"EG15T901","locality":"EG150243","name_ar":"مسير","name_en":"Masir","refs":["kafrCities"]},
+  {"code":"EG15T902","locality":"EG1511P01","name_ar":"برج البرلس","name_en":"Borg El Burullus","refs":["kafrCities"]},
+  {"code":"EG15T903","locality":"EG150228","name_ar":"سيدي غازي","name_en":"Sidi Ghazi","refs":["kafrCities"]},
+  {"code":"EG15T904","locality":"EG1503P01","name_ar":"مصيف بلطيم","name_en":"Baltim Resort","refs":["kafrCities"]},
+  {"code":"EG18T901","locality":"EG181401","name_ar":"وادي النطرون","name_en":"Wadi El Natrun","refs":["natrun"]},
+  {"code":"EG18T902","locality":"EG181701","name_ar":"النوبارية الجديدة","name_en":"New Nubaria","refs":["nubaria"]},
+  {"code":"EG19T901","locality":"EG190501","name_ar":"التل الكبير","name_en":"El Tell El Kebir","refs":["ismCities"]},
+  {"code":"EG19T902","locality":"EG190502","name_ar":"القصاصين الجديدة","name_en":"New Qassasin","refs":["ismCities"]},
+  {"code":"EG19T903","locality":"EG190401","name_ar":"أبو صوير","name_en":"Abu Suwir","refs":["ismCities"]},
+  {"code":"EG32T901","locality":"EG320215","name_ar":"بلاط","name_en":"Balat","refs":["balat"]},
+  {"code":"EG33T901","locality":"EG330202","name_ar":"العلمين","name_en":"El Alamein","refs":["matrouh"]},
+  {"code":"EG33T902","locality":"EG330102","name_ar":"النجيلة","name_en":"El Negaila","refs":["matrouh"]},
+  {"code":"EG35T901","locality":"EG350302","name_ar":"أبو زنيمة","name_en":"Abu Zenima","refs":["sinai"]}
+]
